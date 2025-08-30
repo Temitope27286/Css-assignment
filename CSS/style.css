@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+     font-family: "Signika", sans-serif;
+
+}
+:root {
+    --primarycolorBlue: #2563EB;
+    --colouredblue: #00BFFB ;
+    --colorwhite: #FFFFFF;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 25px 50px;
+}
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 80px;
+}
+a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+.contact-btn {
+    justify-self: end;
+    background-color: #2563EB;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 3px;
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.hero_section {
+    background-image:url(../images/background.jpg) ;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: multiply;
+    border-color: var(--primarycolorBlue);
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: darkblue;
+    
+
+    
+}
+h1 {
+    
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #2100fb7c;
+}
+p {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #FFFFFF
+
+    ;
+    
+}
+.botton {
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
